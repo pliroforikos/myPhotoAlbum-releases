@@ -1,6 +1,6 @@
 # 📸 PhotoAlbum Creator Pro
 
-**Έκδοση:** 1.5.0 &bull; **Δημιουργός:** [Λέων Προκόπης (plarg.gr)](https://plarg.gr) &bull; [📘 Αναλυτικό Εγχειρίδιο Χρήστη (MANUAL.md)](./docs/MANUAL.md)
+**Έκδοση:** 1.5.1 &bull; **Δημιουργός:** [Λέων Προκόπης (plarg.gr)](https://plarg.gr) &bull; [📘 Αναλυτικό Εγχειρίδιο Χρήστη (MANUAL.md)](./docs/MANUAL.md) &bull; [📘 User Manual in English](./docs/MANUAL.en.md)
 
 [![Latest Release](https://img.shields.io/github/v/release/pliroforikos/myPhotoAlbum-releases?style=for-the-badge&color=e37d00&label=%CE%88%CE%BA%CE%B4%CE%BF%CF%83%CE%B7)](https://github.com/pliroforikos/myPhotoAlbum-releases/releases/latest)
 [![Platform Windows](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)](https://github.com/pliroforikos/myPhotoAlbum-releases/releases/latest)
@@ -15,14 +15,19 @@
 
 | Αρχείο | Τύπος | Μέγεθος | Περιγραφή |
 | :--- | :--- | :--- | :--- |
-| [**PhotoAlbumCreator-Portable.exe**](https://github.com/pliroforikos/myPhotoAlbum-releases/releases/latest/download/PhotoAlbumCreator-Portable.exe) | **Portable (.exe)** | ~117 MB | **Έκδοση 1.5.0 - Έτοιμο για άμεση εκτέλεση.** Δεν απαιτεί καμία εγκατάσταση. Τρέχει άμεσα από οποιονδήποτε φάκελο ή USB stick. |
-| [**PhotoAlbumCreator-Setup.exe**](https://github.com/pliroforikos/myPhotoAlbum-releases/releases/latest/download/PhotoAlbumCreator-Setup.exe) | **Εγκατάσταση (.exe)** | ~131 MB | **Έκδοση 1.5.0 - Πρόγραμμα εγκατάστασης.** Εγκαθιστά την εφαρμογή για τον τρέχοντα χρήστη (χωρίς δικαιώματα διαχειριστή), με επιλογή φακέλου και συντομεύσεις στην επιφάνεια εργασίας και στο μενού Έναρξη. Απεγκατάσταση από τις Ρυθμίσεις → Εφαρμογές. |
+| [**PhotoAlbumCreator-Portable.exe**](https://github.com/pliroforikos/myPhotoAlbum-releases/releases/latest/download/PhotoAlbumCreator-Portable.exe) | **Portable (.exe)** | ~117 MB | **Έκδοση 1.5.1 - Έτοιμο για άμεση εκτέλεση.** Δεν απαιτεί καμία εγκατάσταση. Τρέχει άμεσα από οποιονδήποτε φάκελο ή USB stick. |
+| [**PhotoAlbumCreator-Setup.exe**](https://github.com/pliroforikos/myPhotoAlbum-releases/releases/latest/download/PhotoAlbumCreator-Setup.exe) | **Εγκατάσταση (.exe)** | ~131 MB | **Έκδοση 1.5.1 - Πρόγραμμα εγκατάστασης.** Εγκαθιστά την εφαρμογή για τον τρέχοντα χρήστη (χωρίς δικαιώματα διαχειριστή), με επιλογή φακέλου και συντομεύσεις στην επιφάνεια εργασίας και στο μενού Έναρξη. Απεγκατάσταση από τις Ρυθμίσεις → Εφαρμογές. |
 
 > ℹ️ Τα αρχεία δεν φέρουν ψηφιακή υπογραφή, οπότε τα Windows (SmartScreen) μπορεί να εμφανίσουν προειδοποίηση την πρώτη φορά: επιλέξτε **«Περισσότερες πληροφορίες» → «Εκτέλεση οπωσδήποτε»**. Το Portable και το εγκατεστημένο πρόγραμμα μοιράζονται την ίδια αυτόματη αποθήκευση εργασίας.
 
 ---
 
-## 🆕 Τι Νέο στην Έκδοση 1.5.0
+## 🆕 Τι Νέο στην Έκδοση 1.5.1
+
+- **Αγγλικό εγχειρίδιο:** [User Manual](./docs/MANUAL.en.md).
+- **Διόρθωση:** στα αγγλικά, το Έξυπνο Άλμπουμ δείχνει και το μέγεθος σελίδας στα αγγλικά.
+
+## Έκδοση 1.5.0
 
 - **Φωτογραφίες πάνω στη ράχη:** ένα πλαίσιο μπορεί να συνεχίζει στην απέναντι σελίδα του σαλονιού.
 - **98 νέα πρότυπα δισέλιδου**, από 1 έως 30 φωτογραφίες.
@@ -162,6 +167,7 @@
 
 Στον φάκελο [`docs/`](./docs/) διατίθεται το πλήρες εγχειρίδιο:
 - 📘 [**Αναλυτικό Εγχειρίδιο Χρήστη (MANUAL.md)**](./docs/MANUAL.md): Οδηγός βήμα-προς-βήμα για όλες τις λειτουργίες.
+- 📘 [**User Manual (MANUAL.en.md)**](./docs/MANUAL.en.md): The same guide in English.
 
 ---
 

@@ -1,6 +1,8 @@
 # 📘 PhotoAlbum Creator Pro — Εγχειρίδιο Χρήστη
 
-**Έκδοση:** 1.5.0 &bull; **Δημιουργός:** [Λέων Προκόπης (plarg.gr)](https://plarg.gr)
+**Ελληνικά** &bull; [English](./MANUAL.en.md)
+
+**Έκδοση:** 1.5.1 &bull; **Δημιουργός:** [Λέων Προκόπης (plarg.gr)](https://plarg.gr)
 
 Καλώς ήρθατε στο εγχειρίδιο του **PhotoAlbum Creator Pro**, της τοπικής (offline) εφαρμογής δημιουργίας φωτογραφικών λευκωμάτων για Windows.
 
